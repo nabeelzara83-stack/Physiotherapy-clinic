@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HMLT Physiotherapy Clinic | Dr. Areej Fatima | Gojra</title>
+    <meta name="description" content="Expert Physiotherapy & Rehabilitation Care in Gojra by Dr. Areej Fatima. Specializing in pain relief without surgery or medicine.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        teal: { 500: '#0d9488', 600: '#0f766e' },
+                        navy: { 800: '#1e1b4b', 900: '#0f172a' },
+                        lightGrey: '#f8fafc'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .dark .glass-nav {
+            background: rgba(15, 23, 42, 0.8);
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(13, 148, 136, 0.1), 0 10px 10px -5px rgba(13, 148, 136, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-lightGrey text-slate-800 dark:bg-navy-900 dark:text-slate-100 transition-colors duration-300">
+
+    <!-- Floating Contact Buttons -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col space-y-3">
+        <a href="https://wa.me/923029734852" target="_blank" class="bg-green-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center">
+            <i class="fab fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="tel:+923029734852" class="bg-teal-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center">
+            <i class="fas fa-phone text-2xl"></i>
+        </a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-40 glass-nav border-b border-slate-200/50 dark:border-slate-700/50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-teal-500 p-2 rounded-lg">
+                    <i class="fas fa-hand-holding-medical text-white text-xl"></i>
+                </div>
+                <span class="text-2xl font-heading font-extrabold text-navy-800 dark:text-white uppercase tracking-tighter">HMLT <span class="text-teal-500">Physio</span></span>
+            </div>
+            
+            <div class="hidden lg:flex items-center space-x-8 font-medium">
+                <a href="#home" class="hover:text-teal-500 transition">Home</a>
+                <a href="#services" class="hover:text-teal-500 transition">Services</a>
+                <a href="#about" class="hover:text-teal-500 transition">About</a>
+                <a href="#process" class="hover:text-teal-500 transition">Process</a>
+                <a href="#appointment" class="bg-teal-500 text-white px-6 py-2.5 rounded-full hover:bg-navy-800 transition shadow-lg shadow-teal-500/20">Book Appointment</a>
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition">
+                    <i id="theme-icon" class="fas fa-moon text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="lg:hidden text-2xl" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <span class="inline-block px-4 py-1.5 mb-6 text-sm font-bold tracking-widest text-teal-500 uppercase bg-teal-50 dark:bg-teal-900/30 rounded-full border border-teal-100 dark:border-teal-800">
+                    Clinic in Gojra, Pakistan
+                </span>
+                <h1 class="text-5xl lg:text-7xl font-heading font-extrabold leading-tight text-navy-800 dark:text-white mb-6">
+                    Expert Physiotherapy & <span class="text-teal-500 italic">Rehabilitation</span> Care
+                </h1>
+                <p class="text-xl text-slate-600 dark:text-slate-400 mb-10 leading-relaxed max-w-xl">
+                    "Treating Pain Without Medicine or Surgery" — We help you recover from pain and return to a healthy life using modern evidence-based techniques.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#appointment" class="bg-teal-500 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-navy-800 transition shadow-xl shadow-teal-500/30">Book Appointment</a>
+                    <a href="https://wa.me/923029734852" class="bg-white dark:bg-slate-800 text-navy-800 dark:text-white border-2 border-slate-200 dark:border-slate-700 px-8 py-4 rounded-xl font-bold text-lg hover:border-teal-500 transition">WhatsApp Now</a>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-teal-500/10 rounded-full blur-3xl"></div>
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=2070" 
+                     alt="Physiotherapy Treatment" 
+                     class="rounded-3xl shadow-2xl relative z-10 w-full object-cover aspect-square md:aspect-video lg:aspect-square">
+                <div class="absolute -bottom-6 -left-6 bg-white dark:bg-navy-800 p-6 rounded-2xl shadow-xl z-20 flex items-center space-x-4 border border-slate-100 dark:border-slate-700">
+                    <div class="bg-teal-100 dark:bg-teal-900/50 p-3 rounded-full">
+                        <i class="fas fa-check text-teal-500 text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm font-bold">Dr. Areej Fatima</p>
+                        <p class="text-xs text-slate-500">Lead Physiotherapist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white dark:bg-navy-800/50 transition-colors">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-teal-500 font-bold uppercase tracking-widest mb-4">About the Clinic</h2>
+                <h3 class="text-3xl md:text-5xl font-heading font-extrabold mb-8 text-navy-800 dark:text-white">Professional Rehabilitation Excellence</h3>
+                <p class="text-lg leading-relaxed text-slate-600 dark:text-slate-400">
+                    Welcome to <strong>HMLT Physiotherapy Clinic</strong>. We provide professional physiotherapy treatments using modern rehabilitation techniques without unnecessary medicines or surgery. Our mission is to improve your health, restore movement, and help you live pain-free under the expert supervision of <strong>Dr. Areej Fatima</strong>.
+                </p>
+            </div>
+            
+            <!-- Why Choose Us Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-20">
+                <div class="p-8 rounded-3xl bg-lightGrey dark:bg-navy-900 border border-slate-100 dark:border-slate-800" data-aos="fade-up">
+                    <i class="fas fa-user-md text-3xl text-teal-500 mb-6"></i>
+                    <h4 class="font-bold text-xl mb-3">Experienced Doctor</h4>
+                    <p class="text-sm text-slate-500">Expert care by Dr. Areej Fatima with modern clinical expertise.</p>
+                </div>
+                <div class="p-8 rounded-3xl bg-lightGrey dark:bg-navy-900 border border-slate-100 dark:border-slate-800" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-vial text-3xl text-teal-500 mb-6"></i>
+                    <h4 class="font-bold text-xl mb-3">Evidence-Based</h4>
+                    <p class="text-sm text-slate-500">Treatments backed by the latest clinical research and science.</p>
+                </div>
+                <div class="p-8 rounded-3xl bg-lightGrey dark:bg-navy-900 border border-slate-100 dark:border-slate-800" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-home text-3xl text-teal-500 mb-6"></i>
+                    <h4 class="font-bold text-xl mb-3">Home Physio</h4>
+                    <p class="text-sm text-slate-500">Professional services delivered at your doorstep for your convenience.</p>
+                </div>
+                <div class="p-8 rounded-3xl bg-lightGrey dark:bg-navy-900 border border-slate-100 dark:border-slate-800" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-wallet text-3xl text-teal-500 mb-6"></i>
+                    <h4 class="font-bold text-xl mb-3">Affordable Care</h4>
+                    <p class="text-sm text-slate-500">Premium healthcare services at rates that are accessible to everyone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-2xl">
+                    <h2 class="text-teal-500 font-bold uppercase tracking-widest mb-4">Our Services</h2>
+                    <h3 class="text-4xl md:text-5xl font-heading font-extrabold text-navy-800 dark:text-white">Specialized Treatments for Every Condition</h3>
+                </div>
+                <a href="#appointment" class="text-teal-500 font-bold flex items-center group">
+                    Book a consultation <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Single Service Card -->
+                <div class="service-card p-10 bg-white dark:bg-navy-800 rounded-[2.5rem] border border-slate-100 dark:border-slate-700 transition-all duration-300">
+                    <div class="w-14 h-14 bg-teal-50 dark:bg-teal-900/30 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-crutches text-2xl text-teal-500"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Rehabilitation</h4>
+                    <p class="text-slate-500 dark:text-slate-400">Post-surgery, stroke, and sports injury recovery programs designed to restore mobility.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card p-10 bg-white dark:bg-navy-800 rounded-[2.5rem] border border-slate-100 dark:border-slate-700 transition-all duration-300">
+                    <div class="w-14 h-14 bg-teal-50 dark:bg-teal-900/30 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-filler-drip text-2xl text-teal-500"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Dry Cupping & Hijama</h4>
+                    <p class="text-slate-500 dark:text-slate-400">Traditional and modern cupping therapy for detoxification and pain management.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card p-10 bg-white dark:bg-navy-800 rounded-[2.5rem] border border-slate-100 dark:border-slate-700 transition-all duration-300">
+                    <div class="w-14 h-14 bg-teal-50 dark:bg-teal-900/30 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-needle text-2xl text-teal-500"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Dry Needling</h4>
+                    <p class="text-slate-500 dark:text-slate-400">Targeted intramuscular stimulation to release trigger points and chronic tension.</p>
+                </div>
+            </div>
+
+            <!-- Services List -->
+            <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="flex items-center space-x-3 bg-white dark:bg-navy-800 p-4 rounded-xl border border-slate-100 dark:border-slate-700">
+                    <i class="fas fa-check-circle text-teal-500"></i>
+                    <span class="font-semibold text-sm">Frozen Shoulder</span>
+                </div>
+                <div class="flex items-center space-x-3 bg-white dark:bg-navy-800 p-4 rounded-xl border border-slate-100 dark:border-slate-700">
+                    <i class="fas fa-check-circle text-teal-500"></i>
+                    <span class="font-semibold text-sm">Arthritis Care</span>
+                </div>
+                <div class="flex items-center space-x-3 bg-white dark:bg-navy-800 p-4 rounded-xl border border-slate-100 dark:border-slate-700">
+                    <i class="fas fa-check-circle text-teal-500"></i>
+                    <span class="font-semibold text-sm">K-Taping</span>
+                </div>
+                <div class="flex items-center space-x-3 bg-white dark:bg-navy-800 p-4 rounded-xl border border-slate-100 dark:border-slate-700">
+                    <i class="fas fa-check-circle text-teal-500"></i>
+                    <span class="font-semibold text-sm">Neck & Back Pain</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatment Process -->
+    <section id="process" class="py-24 bg-navy-800 text-white overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-teal-400 font-bold uppercase tracking-widest mb-4">How We Work</h2>
+                <h3 class="text-4xl md:text-5xl font-heading font-extrabold mb-8">Your Path to Recovery</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-5 gap-8 relative">
+                <div class="text-center group" data-aos="fade-up">
+                    <div class="w-20 h-20 bg-navy-900 border-2 border-teal-500 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-teal-500 transition-colors duration-500">
+                        <span class="text-2xl font-bold">01</span>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">Consultation</h4>
+                </div>
+                <div class="text-center group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-navy-900 border-2 border-teal-500 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-teal-500 transition-colors duration-500">
+                        <span class="text-2xl font-bold">02</span>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">Assessment</h4>
+                </div>
+                <div class="text-center group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-navy-900 border-2 border-teal-500 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-teal-500 transition-colors duration-500">
+                        <span class="text-2xl font-bold">03</span>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">Diagnosis</h4>
+                </div>
+                <div class="text-center group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-navy-900 border-2 border-teal-500 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-teal-500 transition-colors duration-500">
+                        <span class="text-2xl font-bold">04</span>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">Plan</h4>
+                </div>
+                <div class="text-center group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-20 h-20 bg-navy-900 border-2 border-teal-500 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-teal-500 transition-colors duration-500">
+                        <span class="text-2xl font-bold">05</span>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">Recovery</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home Physiotherapy Section -->
+    <section class="py-24 bg-teal-500 text-white relative">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 items-center gap-12">
+            <div>
+                <h3 class="text-4xl md:text-5xl font-heading font-extrabold mb-6">Physiotherapy at Your Home</h3>
+                <p class="text-xl text-teal-50 mb-8 leading-relaxed">
+                    Can't visit the clinic? No problem. We provide professional physiotherapy services at patients' homes for those with limited mobility.
+                </p>
+                <div class="flex space-x-6">
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-check-circle"></i>
+                        <span class="font-bold">Gojra City</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-check-circle"></i>
+                        <span class="font-bold">Surrounding Areas</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white/10 p-4 rounded-[2rem] border border-white/20">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&q=80&w=1000" alt="Home Physio" class="rounded-[1.5rem] shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-white dark:bg-navy-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-center text-4xl font-heading font-extrabold mb-16">Patient Reviews</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="p-8 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm" data-aos="fade-up">
+                    <div class="text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="italic text-slate-500 mb-6">"Dr. Areej is amazing. My back pain was gone in 3 sessions!"</p>
+                    <p class="font-bold">- Muhammad Irfan</p>
+                </div>
+                <!-- Repeat for others -->
+                <div class="p-8 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="italic text-slate-500 mb-6">"Highly professional Hijama service. Very clean clinic."</p>
+                    <p class="font-bold">- Saira Bibi</p>
+                </div>
+                <div class="p-8 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="italic text-slate-500 mb-6">"Best physiotherapist in Gojra for sports injuries."</p>
+                    <p class="font-bold">- Ahmed Raza</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section id="appointment" class="py-24 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto bg-white dark:bg-navy-800 rounded-[3rem] shadow-2xl overflow-hidden border border-slate-100 dark:border-slate-700 flex flex-col md:flex-row">
+                <div class="md:w-1/3 bg-teal-500 p-12 text-white">
+                    <h3 class="text-3xl font-heading font-bold mb-6">Booking Info</h3>
+                    <p class="mb-8 opacity-90">Please fill the form to reserve your time slot. Our team will call you back to confirm.</p>
+                    <div class="space-y-6">
+                        <div>
+                            <p class="text-teal-100 text-sm">Working Hours</p>
+                            <p class="font-bold" id="admin-working-hours">Everyday: 10:00 AM – 3:00 PM</p>
+                        </div>
+                        <div>
+                            <p class="text-teal-100 text-sm">Location</p>
+                            <p class="font-bold">Munawar Hospital, Gojra</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-2/3 p-12">
+                    <form class="grid md:grid-cols-2 gap-6">
+                        <div class="md:col-span-1">
+                            <label class="block text-sm font-bold mb-2">Full Name</label>
+                            <input type="text" placeholder="John Doe" class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 dark:bg-navy-900 outline-none focus:border-teal-500 transition">
+                        </div>
+                        <div class="md:col-span-1">
+                            <label class="block text-sm font-bold mb-2">Phone Number</label>
+                            <input type="tel" placeholder="+92" class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 dark:bg-navy-900 outline-none focus:border-teal-500 transition">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block text-sm font-bold mb-2">Health Problem</label>
+                            <textarea rows="3" placeholder="Describe your pain..." class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 dark:bg-navy-900 outline-none focus:border-teal-500 transition"></textarea>
+                        </div>
+                        <div class="md:col-span-1">
+                            <label class="block text-sm font-bold mb-2">Preferred Date</label>
+                            <input type="date" class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 dark:bg-navy-900 outline-none focus:border-teal-500 transition">
+                        </div>
+                        <div class="md:col-span-1">
+                            <label class="block text-sm font-bold mb-2">Time</label>
+                            <input type="time" class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 dark:bg-navy-900 outline-none focus:border-teal-500 transition">
+                        </div>
+                        <div class="md:col-span-2">
+                            <button class="w-full bg-teal-500 text-white py-4 rounded-xl font-bold text-lg hover:bg-navy-800 transition shadow-lg shadow-teal-500/20">
+                                Confirm Appointment
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-900 text-slate-400 py-20 border-t border-slate-800">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="md:col-span-1">
+                    <span class="text-2xl font-heading font-extrabold text-white uppercase tracking-tighter mb-6 block">HMLT <span class="text-teal-500">Physio</span></span>
+                    <p class="text-sm leading-relaxed mb-6">Expert rehabilitation care in Gojra. Treating pain without medicine or surgery since day one.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:text-white hover:bg-teal-500 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:text-white hover:bg-teal-500 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/923029734852" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:text-white hover:bg-teal-500 transition"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="#home" class="hover:text-teal-500">Home</a></li>
+                        <li><a href="#about" class="hover:text-teal-500">About Us</a></li>
+                        <li><a href="#services" class="hover:text-teal-500">Services</a></li>
+                        <li><a href="#appointment" class="hover:text-teal-500">Booking</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Services</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li>Stroke Rehabilitation</li>
+                        <li>Dry Needling</li>
+                        <li>Hijama Therapy</li>
+                        <li>K-Taping</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Contact</h4>
+                    <p class="text-sm mb-4">Munawar Hospital, Jhang Road, Gojra</p>
+                    <p class="text-sm mb-4">+92 302 9734852</p>
+                    <p class="text-sm">areej.fatima@email.com</p>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-800 text-center text-xs">
+                Copyright © 2024 HMLT Physiotherapy Clinic. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({ duration: 800, once: true });
+
+        // Dark Mode Toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const html = document.documentElement;
+
+        themeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            if (html.classList.contains('dark')) {
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            } else {
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+            }
+        });
+
+        // Simple Admin Simulation (Edit timings here easily)
+        const clinicConfig = {
+            timings: "Everyday: 10:00 AM – 3:00 PM"
+        };
+        document.getElementById('admin-working-hours').innerText = clinicConfig.timings;
+
+        // Mobile Menu placeholder
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            alert('Mobile menu toggled - Ready for additional navigation items');
+        });
+    </script>
+</body>
+</html>
